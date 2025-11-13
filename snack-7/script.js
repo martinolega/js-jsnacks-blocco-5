@@ -21,3 +21,13 @@ const students = [
 
 // Recupera i dati dello studente con id 2
 // Risultato: { id: 2, name: 'Mario Banfi', age: 34, class: '4A' }
+
+const target = students.find(function({id}){
+  if(id === 2)
+  {
+    return true;
+  }
+  return false;
+});
+
+console.log(target);
